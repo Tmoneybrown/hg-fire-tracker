@@ -55,7 +55,7 @@ var TRACKER_DATA = {
         { name: "Level 1", stages: [true, true, true, true, true] },
         { name: "Level 2", stages: [true, true, true, true, true] },
         { name: "Level 3", stages: [true, true, true, true, true] },
-        { name: "Level 4/5", stages: [true, true, true, true, false] },
+        { name: "Level 4/5", stages: [true, true, true, true, true] },
         { name: "Pavilion Level 1 & 2", stages: [true, false, false, false, false] },
       ],
       fab: [
