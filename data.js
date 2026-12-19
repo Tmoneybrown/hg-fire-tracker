@@ -43,7 +43,7 @@
 */
 
 var TRACKER_DATA = {
-  asOf: "2026-12-18",
+  asOf: "2026-12-19",
 
   stages: ["Design", "Field Checks", "Calced", "Listed", "Delivered"],
 
@@ -98,7 +98,7 @@ var TRACKER_DATA = {
         },
       ],
       todos: [
-        { text: "Go over Standpipe and Pump layouts with Brent", due: "2026-11-02", done: false },
+        { text: "Go over Standpipe and Pump layouts with Brent", due: "2026-11-02", done: true, completed: "2026-12-19" },
         { text: "Wait for Architects to Resubmit Standpipe", done: false },
         { text: "Create page layout for Standpipe and Pump", due: "2026-11-02", done: true, completed: "2026-11-10" },
         { text: "Send shop drawings to Clark Construction", due: "2026-11-02", done: true },
@@ -110,7 +110,7 @@ var TRACKER_DATA = {
       name: "811 Louisiana St, PG Loading Dock (Pipe Replacement)",
       areas: [
         { name: "Part 1", stages: [true, true, true, true, false] },
-        { name: "Part 2", stages: [false, true, true, false, false] },
+        { name: "Part 2", stages: [true, true, true, false, false] },
       ],
       todos: [],
     },
