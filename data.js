@@ -43,7 +43,7 @@
 */
 
 var TRACKER_DATA = {
-  asOf: "2026-12-19",
+  asOf: "2026-12-21",
 
   stages: ["Design", "Field Checks", "Calced", "Listed", "Delivered"],
 
