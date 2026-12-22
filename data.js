@@ -115,7 +115,7 @@ var TRACKER_DATA = {
       number: "4421",
       name: "811 Louisiana St, PG Loading Dock (Pipe Replacement)",
       areas: [
-        { name: "Part 1", stages: [true, true, true, true, false] },
+        { name: "Part 1", stages: [true, true, true, true, true] },
         { name: "Part 2", stages: [true, true, true, false, false] },
       ],
       todos: [],
